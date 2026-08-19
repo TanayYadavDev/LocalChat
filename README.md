@@ -236,10 +236,10 @@ Do not implement custom encryption or cryptographic primitives.
 
 ### Phase 0 — Setup
 
-* [ ] Initialize project
-* [ ] Build basic UI
-* [ ] Set up local database
-* [ ] Generate device identity
+* [x] Initialize project
+* [x] Build basic UI
+* [x] Set up local database
+* [x] Generate device identity
 
 ### Phase 1 — Two-Device Chat
 
